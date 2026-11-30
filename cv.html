@@ -2,152 +2,95 @@
 layout: default
 title: CV
 permalink: /cv/
-description: CV of Amirmahdi Shokatabadi, covering experience in market risk and financial product ownership, an MSc in Banking & Finance from Utrecht University, and skills.
+description: Education, selected experience and projects in banking and finance. Amirmahdi Shokatabadi, MSc Utrecht University.
 ---
+<div class="cv-page">
 <header class="page-head">
   <p class="eyebrow">CV</p>
-  <p class="print-only print-name">Amirmahdi Shokatabadi · {{ site.email }} · linkedin.com/in/{{ site.linkedin }} · {{ site.url | remove: "https://" }}</p>
+  <p class="print-only print-name">{{ site.email }} · linkedin.com/in/{{ site.linkedin }} · {{ site.url | remove: "https://" }}</p>
   <h1>Amirmahdi Shokatabadi</h1>
-  <p class="lead">Market risk, return measurement and financial data, plus research in empirical finance.</p>
-  <p class="links print-btn"><button class="btn" type="button" onclick="window.print()">Print or save as PDF</button><a class="btn" href="{{ '/assets/papers/amirmahdi-shokatabadi-academic-cv.pdf' | relative_url }}">Academic CV (PDF)</a><a class="btn" href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  <p class="lead">Banking &amp; finance graduate with experience in financial risk.</p>
+  <p class="links print-btn"><a class="btn primary" href="{{ '/assets/papers/amirmahdi-shokatabadi-academic-cv.pdf' | relative_url }}">Academic CV (PDF)</a><button class="btn" type="button" onclick="window.print()">Print or save as PDF</button><a class="cv-contact" href="mailto:{{ site.email }}">Email me</a></p>
 </header>
 
-<section class="section">
-  <div class="section-label"><h2>Experience</h2></div>
+<section class="section" aria-labelledby="cv-education">
+  <div class="section-label"><h2 id="cv-education">Education</h2></div>
   <div>
-
-  <article class="entry">
-    <div class="entry-head">
-      <div><h3>Financial Product Owner, Portfolio &amp; Trade Data</h3><p class="org">Mofid Securities</p></div>
-      <p class="when">Jun 2026 to Oct 2026</p>
-    </div>
-    <p class="context">Brokerage and asset manager with 13M+ clients. Portfolio team of the Easy Trader app (7M+ users).</p>
-    <ul>
-      <li>Led the Time-Weighted Return feature from methodology to release readiness: 95%+ calculation success and 90%+ displayable rate on production data.</li>
-      <li>Chose and tested the methods for the app's risk measures: volatility, historical VaR, maximum drawdown, Sharpe ratio and beta.</li>
-      <li>Cut Money-Weighted Return discrepancies by 50%+ for 2M+ users by tracing mismatches to edge cases and prioritising the fixes.</li>
-      <li>Defined transaction-mapping rules that separate trades, dividends, bonus shares, rights issues, broker changes and credit events from external cash flows.</li>
-      <li>Reduced return mismatches by about 30% by aligning the Options and Credit teams on the shared calculations.</li>
-      <li>Co-owned the backlog of a DevOps squad: refinement, two-week sprints, user stories and acceptance criteria; specified monitoring and alerting and joined release go/no-go decisions.</li>
-      <li>Mapped legacy and new APIs field by field and documented the migration risks for trade and portfolio data.</li>
-    </ul>
-  </article>
-
-  <article class="entry">
-    <div class="entry-head">
-      <div><h3>Financial Risk Analyst, Market Risk &amp; Trade Controls</h3><p class="org">Damavand Investment Bank</p></div>
-      <p class="when">Jan 2025 to Mar 2026</p>
-    </div>
-    <p class="context">Investment bank with $500M in assets under management.</p>
-    <ul>
-      <li>Monitored market risk for equity, fixed-income and gold funds: VaR (historical and Monte Carlo), stress tests, duration and liquidity.</li>
-      <li>Estimated stock betas and factor models for the Iranian market, and built and validated a dataset of all Iranian mutual funds and their holdings from web scraping and APIs.</li>
-      <li>Reconciled daily trades, positions and cash against custodian, trading and accounting systems, and automated the matching with Python and SQL.</li>
-      <li>Investigated trade breaks, failed settlements and pricing discrepancies; documented root causes and added preventive controls.</li>
-      <li>Built the data pipeline behind fund risk reports (<a href="{{ '/projects/fund-risk/' | relative_url }}">Fund Risk Toolkit</a>, <a href="{{ '/projects/fund-network/' | relative_url }}">market data tools</a>) and tracked key risk indicators in Power BI.</li>
-    </ul>
-  </article>
-
+    <article class="entry">
+      <div class="entry-head">
+        <div><h3>MSc Banking and Finance</h3><p class="org">Utrecht University · GPA 7.11 / 10</p></div>
+        <p class="when">2023–2024</p>
+      </div>
+      <p>Asset Pricing, Empirical Economics, Financial Data Analytics and Risk Management.</p>
+      <p>Thesis on temperature anomalies and US stock returns. <a href="{{ '/research/' | relative_url }}">Read the research →</a></p>
+    </article>
+    <article class="entry">
+      <div class="entry-head">
+        <div><h3>BSc Financial Management</h3><p class="org">Kharazmi University · GPA 3.57 / 4</p></div>
+        <p class="when">2018–2022</p>
+      </div>
+      <p>Mathematics, statistics, operations research and econometrics.</p>
+    </article>
   </div>
 </section>
 
-<section class="section">
-  <div class="section-label"><h2>Research &amp; teaching</h2></div>
+<section class="section" aria-labelledby="cv-experience">
+  <div class="section-label"><h2 id="cv-experience">Experience</h2></div>
   <div>
-
-  <article class="entry">
-    <div class="entry-head">
-      <div><h3>Independent research: extending the thesis</h3><p class="org">Advisor: Dr. Fatemeh Salimi · paused</p></div>
-      <p class="when">Apr 2025 to Sep 2025</p>
-    </div>
-    <ul><li>Began extending my thesis to compare how developed and emerging markets price temperature shocks. Collected stock and firm data and geocoded firm addresses from 10-K filings with OpenStreetMap in Python.</li></ul>
-  </article>
-
-  <article class="entry">
-    <div class="entry-head">
-      <div><h3>Research Assistant (volunteer)</h3><p class="org">RiskLab, Toronto (remote) · Supervisor: Dr. Hamid Arian</p></div>
-      <p class="when">Jul 2024 to Dec 2024</p>
-    </div>
-    <ul><li>Co-developed RiskLabAI, an open-source Python library for financial machine learning: data structures, labelling and sample weighting.</li></ul>
-  </article>
-
-  <article class="entry">
-    <div class="entry-head">
-      <div><h3>Research Assistant</h3><p class="org">Utrecht University · Supervisor: Dr. Thomas Walther</p></div>
-      <p class="when">Jul 2024 to Aug 2024</p>
-    </div>
-    <ul><li>Built and processed large datasets in Python for a project on biodiversity and sustainability risk in financial markets.</li></ul>
-  </article>
-
-  <article class="entry">
-    <div class="entry-head">
-      <div><h3>Teaching Assistant, <i>Financial AI</i></h3><p class="org">University of Toronto (remote)</p></div>
-      <p class="when">Sep 2024 to Dec 2024</p>
-    </div>
-    <ul><li>Built Python notebooks on preparing raw market data for machine learning: tick, volume and dollar bars, triple-barrier labels and uniqueness-based sample weights.</li></ul>
-  </article>
-
-  <article class="entry">
-    <div class="entry-head">
-      <div><h3>Teaching Assistant, <i>Fundamentals of Investment Management</i></h3><p class="org">Kharazmi University</p></div>
-      <p class="when">Jan 2022 to Mar 2022</p>
-    </div>
-    <ul><li>Asked the lecturer for the role as a final-year undergraduate. Led weekly tutorials for 40 students, wrote problem sets and graded assignments.</li></ul>
-  </article>
+    <article class="entry">
+      <div class="entry-head">
+        <div><h3>Financial Product Owner</h3><p class="org">Mofid Securities · Portfolio &amp; Trade Data</p></div>
+        <p class="when">Jun–Oct 2026</p>
+      </div>
+      <ul>
+        <li>Led a time-weighted return feature to release readiness, achieving <strong>95%+ calculation success</strong> on production data.</li>
+        <li>Cut return discrepancies by <strong>50%+ for 2M+ users</strong> by tracing edge cases and prioritising fixes.</li>
+        <li>Selected and tested portfolio risk measures, including volatility, VaR, drawdown and beta.</li>
+      </ul>
+    </article>
+    <article class="entry">
+      <div class="entry-head">
+        <div><h3>Financial Risk Analyst</h3><p class="org">Damavand Investment Bank · Market Risk &amp; Trade Controls</p></div>
+        <p class="when">Jan 2025–Mar 2026</p>
+      </div>
+      <ul>
+        <li>Monitored equity, fixed-income and gold fund risk at an investment bank with <strong>$500M AUM</strong>.</li>
+        <li>Built a dataset of Iranian mutual funds and holdings, and automated trade reconciliation with Python and SQL.</li>
+        <li>Developed fund risk reports using VaR, stress tests, duration and liquidity measures.</li>
+      </ul>
+    </article>
   </div>
 </section>
 
-<section class="section">
-  <div class="section-label"><h2>Academic projects</h2></div>
+<section class="section cv-projects" aria-labelledby="cv-projects">
+  <div class="section-label"><h2 id="cv-projects">Selected projects</h2></div>
   <div>
-    <p class="context">Coursework at Utrecht University. Most have their own page with a demo.</p>
-    <ol class="timeline">
-      <li><time>Jun 2024</time><div><span class="what">Blended finance for climate action</span><span class="where">Two case studies on blended finance, where public or philanthropic money is used to bring in private capital for sustainable development and climate resilience.</span></div></li>
-      <li><time>Jun 2024</time><div><a class="what" href="{{ '/projects/news-sentiment/' | relative_url }}">News sentiment analysis</a><span class="where">Polarity and subjectivity of CNBC articles about Donald Trump, with natural language processing in Python (spaCy).</span></div></li>
-      <li><time>Apr 2024</time><div><a class="what" href="{{ '/projects/options-market-making/' | relative_url }}">Option market making</a><span class="where">A market-making algorithm for options using the Greeks and high-frequency data, in a course run with Optiver. Our team came second in the Optiver Algo-Competition.</span></div></li>
-      <li><time>Feb 2024</time><div><a class="what" href="{{ '/projects/pairs-trading/' | relative_url }}">Relative value spread trading</a><span class="where">A pairs-trading strategy: Engle-Granger cointegration tests, then trading the spread when it moves away from its long-run relation.</span></div></li>
-      <li><time>Jan 2024</time><div><a class="what" href="{{ '/projects/bitcoin-gold/' | relative_url }}">Bitcoin and gold as geopolitical hedges</a><span class="where">Time-series tests of how the two assets respond when geopolitical risk rises.</span></div></li>
-      <li><time>Jan 2024</time><div><a class="what" href="{{ '/projects/yield-curve/' | relative_url }}">Risk management</a><span class="where">Interest-rate risk with principal component analysis, and Value-at-Risk by the historical and model-building methods.</span></div></li>
-      <li><time>Nov 2023</time><div><span class="what">M&amp;A announcements in US tech</span><span class="where">An event study of abnormal stock returns around merger and acquisition announcements.</span></div></li>
-    </ol>
+    <div class="cv-project-grid">
+      <article class="cv-project">
+        <p class="cv-project-note">Utrecht · 2024</p>
+        <h3><a href="{{ '/projects/options-market-making/' | relative_url }}">Option market making</a></h3>
+        <p>Options algorithm using the Greeks. <strong>2nd place</strong> in the Optiver Algo-Competition.</p>
+      </article>
+      <article class="cv-project">
+        <p class="cv-project-note">Utrecht · 2024</p>
+        <h3><a href="{{ '/projects/pairs-trading/' | relative_url }}">Pairs trading</a></h3>
+        <p>Relative-value strategy using cointegration and mean-reverting spreads.</p>
+      </article>
+      <article class="cv-project">
+        <p class="cv-project-note">Utrecht · 2024</p>
+        <h3><a href="{{ '/projects/yield-curve/' | relative_url }}">Interest-rate risk</a></h3>
+        <p>Yield-curve analysis with PCA and historical and model-based VaR.</p>
+      </article>
+    </div>
+    <a class="more-link" href="{{ '/projects/' | relative_url }}">All projects</a>
   </div>
 </section>
 
-<section class="section">
-  <div class="section-label"><h2>Education</h2></div>
-  <div>
-  <article class="entry">
-    <div class="entry-head">
-      <div><h3>MSc Banking and Finance</h3><p class="org">Utrecht University · GPA 7.11 / 10</p></div>
-      <p class="when">2023 to 2024</p>
-    </div>
-    <p>Thesis: <i>Warming Trends: Analyzing the Impact of Temperature Anomalies on the Risk and Return of the US Stock Market</i>
-      (<a href="{{ '/assets/papers/warming-trends-msc-thesis-2024.pdf' | relative_url }}">original PDF</a> · <a href="{{ '/research/' | relative_url }}">revised version</a>).
-      Courses include Asset Pricing, Empirical Economics, Sustainable Finance, Financial Data Analytics, Algorithms in Finance and Risk Management.
-      Part of the CFA Institute University Affiliation Program.</p>
-  </article>
-  <article class="entry">
-    <div class="entry-head">
-      <div><h3>BSc Financial Management</h3><p class="org">Kharazmi University · GPA 3.57 / 4</p></div>
-      <p class="when">2018 to 2022</p>
-    </div>
-    <p>Courses include mathematics, statistics, operations research and econometrics. Since then, online:
-      Linear Algebra (Johns Hopkins, Coursera) and Differential and Integral Calculus (LSE, edX).
-      Top 1% (rank 686 of about 200,000) in the national university entrance exam.</p>
-  </article>
-  </div>
-</section>
-
-<section class="section">
-  <div class="section-label"><h2>Skills</h2></div>
-  <div>
-  <dl class="skills">
-    <div><dt>Markets &amp; risk</dt><dd>VaR, ES and stress tests · TWR and MWR · Sharpe, Sortino, beta · equities and fixed income · option Greeks · trade flow, corporate actions and reconciliation</dd></div>
-    <div><dt>Data &amp; code</dt><dd>Python (pandas, NumPy, statsmodels, linearmodels, scikit-learn, spaCy) · SQL · Julia · Git · Power BI · Excel/VBA · LaTeX · Stata</dd></div>
-    <div><dt>Methods</dt><dd>Panel data · time series · cointegration · PCA · Monte Carlo · event studies · NLP</dd></div>
-    <div><dt>Product</dt><dd>Backlogs and roadmaps · user stories and acceptance criteria · Scrum and Kanban · Jira</dd></div>
-    <div><dt>Languages</dt><dd>Persian (native) · English (fluent) · Dutch (basic, improving)</dd></div>
-    <div><dt>Courses</dt><dd>Text Mining (Utrecht University) · DataCamp: SQL, DAX in Power BI, web scraping, time series, Julia</dd></div>
+<section class="section" aria-labelledby="cv-skills">
+  <div class="section-label"><h2 id="cv-skills">Skills &amp; languages</h2></div>
+  <dl class="cv-skills">
+    <div><dt>Tools</dt><dd>Python · SQL · Excel · Power BI · Stata</dd></div>
+    <div><dt>Languages</dt><dd>Persian (native) · English (fluent) · Dutch (basic)</dd></div>
   </dl>
-  </div>
 </section>
+</div>
